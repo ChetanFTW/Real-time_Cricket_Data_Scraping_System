@@ -1,21 +1,7 @@
 """
-Real-time Cricket Data Scraping System
-=======================================
-Scrapes match schedules from CREX, monitors upcoming matches,
-and automatically triggers live + scorecard scraping when matches begin.
-
 Usage:
     pip install -r requirements.txt
     python cricket_scraper.py
-
-Requirements:
-    playwright>=1.40.0
-    apscheduler>=3.10.0
-    rich>=13.0.0
-    aiofiles>=23.0.0
-
-Install browsers:
-    playwright install chromium
 """
 
 import asyncio
